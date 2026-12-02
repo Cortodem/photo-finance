@@ -4,7 +4,7 @@
     </header>
     <form>
         <div class="input-group mb-3">
-            <label class="input-group-text" for="photoUrl">Subir</label>
+            <label class="input-group-text cursor-pointer" for="photoUrl">Subir</label>
             <input type="file" id="photoUrl" accept="image/*,application/pdf" (change)="onFileChange($event)">
         </div>
         <button class="bg-red-300 hover:bg-red-400 cursor-pointer" type="button" (click)="save()">Subir avatar</button>
